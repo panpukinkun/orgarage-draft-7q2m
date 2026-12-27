@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+
 <title>ORGARAGE｜ホームページのたたき台</title>
 <style>
 :root{--ink:#1c1c1c;--sub:#5c5a56;--line:#e3e0da;--soft:#f7f6f3;--accent:#1f3d2b;}
@@ -109,8 +113,17 @@ footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  body{font-size:15px;line-height:1.9}
 }
 </style>
+<style id="gateStyle">#gate{display:none;padding:90px 24px;text-align:center;color:#5c5a56;font-family:sans-serif;line-height:2;letter-spacing:.04em}html.noauth body>*:not(#gate){display:none!important}html.noauth #gate{display:block}</style>
 </head>
 <body>
+<div id="gate">このページは非公開です。<br>URLをお確かめください。</div>
+<script>
+(function(){
+  var ok = /(\?|&)k=orgarage0327(&|$)/.test(location.search) || location.hash === '#orgarage0327';
+  if(!ok){ document.documentElement.className = 'noauth'; }
+})();
+</script>
+
 <div class="note">ホームページのたたき台（2026-12-27）／写真は構図の図解です。実物が届いたら差し替えます。</div>
 
 <header>
